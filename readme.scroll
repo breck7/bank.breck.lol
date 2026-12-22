@@ -1,0 +1,5 @@
+// Bank of Breck has been renamed to money of a people: money.breck.lol
+
+redirectTo https://money.breck.lol
+buildHtml
+permalink index.html
