@@ -1,5 +1,5 @@
 // We renamed Bank of Breck to money of a people: money.breck.lol
 
-redirectTo https://money.breck.lol
+redirectTo https://slips.breck.lol
 buildHtml
 permalink index.html
